@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+poetry.lock
+.DS_Store
+resultats/checkpoints/
+resultats_essai/checkpoints/
+resultats/adaptateur/
+resultats_essai/adaptateur/
+*.safetensors
+*.bin
+.env
